@@ -1,4 +1,11 @@
+
 # Pseudo-Siamese GRN Inference
+
+## Google Colab
+
+The complete implementation of the proposed model is available in Google Colab.
+
+[Open the Notebook in Google Colab](https://colab.research.google.com/drive/1-BvR_jdkLAWemTtw1XhLOw_Yy65vovHq#scrollTo=mmh-KnF7nMj-)
 
 ## Overview
 This repository contains the implementation of a deep learning model for Gene Regulatory Network (GRN) inference using a Pseudo-Siamese architecture based on Gated Recurrent Units (GRU) and Dense neural networks.
